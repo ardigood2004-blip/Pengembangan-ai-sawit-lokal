@@ -1,0 +1,19 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment dan rahasia
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Cache dan file sementara
+.pytest_cache/
+.mypy_cache/
+*.log
+.DS_Store
+Thumbs.db

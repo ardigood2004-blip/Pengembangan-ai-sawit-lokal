@@ -1,0 +1,11 @@
+# Hama dan Penyakit Utama Kelapa Sawit
+
+Penyakit busuk pangkal batang disebabkan oleh jamur *Ganoderma boninense*. Gejala atau ciri serangan Ganoderma antara lain daun tombak menumpuk tidak membuka, tajuk menguning dan tampak layu, pelepah bawah mengering serta patah menggantung, dan muncul tubuh buah berbentuk kipas (*basidiokarp*) di pangkal batang. Pengendalian penyakit Ganoderma meliputi sanitasi dan pembongkaran tanaman yang terinfeksi berat, pembuatan parit isolasi di sekitar pohon sakit, pemanfaatan jamur antagonis *Trichoderma*, dan pemilihan bibit toleran saat peremajaan. Serangan cenderung meningkat pada blok yang lebih tua dan pada penanaman ulang di bekas tegakan yang pernah terinfeksi.
+
+Hama kumbang tanduk (*Oryctes rhinoceros*) menyerang bagian pucuk tanaman kelapa sawit, terutama pada fase TBM atau tanaman muda. Kumbang dewasa menggerek pangkal pelepah dan jaringan titik tumbuh sehingga daun baru yang terbuka berbentuk seperti kipas atau guntingan segitiga. Pengendalian kumbang tanduk dilakukan secara terpadu melalui sanitasi batang dan sisa pembusukan tempat larva berkembang biak, pemasangan perangkap feromon, serta pemanfaatan agen hayati seperti jamur *Metarhizium* dan virus *Baculovirus*.
+
+Ulat api dan ulat kantong merupakan hama pemakan daun (*defoliator*) yang dapat menurunkan luas daun hijau dan mengganggu fotosintesis. Jika serangan berat tidak ditangani, kehilangan daun dapat menurunkan produksi Tandan Buah Segar (TBS) pada periode berikutnya. Pemantauan rutin melalui sensus hama sangat penting untuk mendeteksi awal populasi, diikuti pengendalian terpadu yang mengutamakan musuh alami dan tanaman inang serangga bermanfaat di gawangan kebun.
+
+Hama tikus di perkebunan kelapa sawit dapat merusak bibit muda maupun memakan buah pada tandan yang mulai matang sehingga menurunkan kualitas dan bobot panen. Pengendalian tikus diupayakan secara terpadu, antara lain dengan menjaga kebersihan kebun serta memanfaatkan predator alami seperti burung hantu (*Tyto alba*) melalui penyediaan pagupon (kandang burung hantu).
+
+> Catatan: Dokumen ini adalah materi contoh ringkas untuk keperluan belajar praktikum. Ambang kritis hama dan SOP pengendalian di lapangan harus mengikuti pedoman resmi kebun dan saran agronom.
